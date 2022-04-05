@@ -33,3 +33,6 @@ and finds the minimum (zero) in the absolute scale
 
 The python file for the analysis is:
 https://github.com/dnp-grenoble/nmr_and_dnp_tools/blob/3f4e44ff697b1f476bdad88bdd76a4ca2d7627d9/t1analysis.py
+
+The jupyter notebook is:
+https://github.com/dnp-grenoble/nmr_and_dnp_tools/blob/703a8741d2472f47aa810952d66690fcfcd3a119/t1analysis.ipynb
