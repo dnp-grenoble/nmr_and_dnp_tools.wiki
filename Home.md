@@ -34,6 +34,9 @@ and finds the minimum (zero) in the absolute scale
 The python file for the analysis is:
 https://github.com/dnp-grenoble/nmr_and_dnp_tools/blob/3f4e44ff697b1f476bdad88bdd76a4ca2d7627d9/t1analysis.ipynb
 
+If you have two components and the respective relaxation times and just want to calculate the optimum buildup time, then the file for analysis is:
+https://github.com/dnp-grenoble/nmr_and_dnp_tools/blob/20d72131f5a76148ab1a86977a6150bbbffdf406/opt_tb_twocomponents.py
+
 ## Dipole Calculator
 
 The script asks the user to input two nuclei.
