@@ -45,3 +45,6 @@ The input should be in the form: 1H, 13C, etc.
 It takes distance between the two nuclei in Angstrom, and calculates the dipolar coupling in Hz and kHz
 
 ![Figure](https://latex.codecogs.com/svg.image?|\frac{\mu_0}{4\pi}\frac{\gamma_1\gamma_2h}{r^3}|)
+
+The file for the calculation is:
+https://github.com/dnp-grenoble/nmr_and_dnp_tools/blob/20d72131f5a76148ab1a86977a6150bbbffdf406/dipolar_strength_calc.py
