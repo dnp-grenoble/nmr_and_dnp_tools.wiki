@@ -32,4 +32,13 @@ To calculate the maximum sensitivity it calculates the differential:
 and finds the minimum (zero) in the absolute scale
 
 The python file for the analysis is:
-https://github.com/dnp-grenoble/nmr_and_dnp_tools/blob/3f4e44ff697b1f476bdad88bdd76a4ca2d7627d9/t1analysis.py
+https://github.com/dnp-grenoble/nmr_and_dnp_tools/blob/3f4e44ff697b1f476bdad88bdd76a4ca2d7627d9/t1analysis.ipynb
+
+## Dipole Calculator
+
+The script asks the user to input two nuclei.
+The input should be in the form: 1H, 13C, etc.
+
+It takes distance between the two nuclei in Angstrom, and calculates the dipolar coupling in Hz and kHz
+
+![Figure](https://latex.codecogs.com/svg.image?|\frac{\mu_0}{4\pi}\frac{\gamma_1\gamma_2h}{r^3}|)
