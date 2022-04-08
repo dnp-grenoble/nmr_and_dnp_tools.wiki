@@ -57,7 +57,14 @@ It asks the user for input of biradical. **Please use the short names from the d
 e.g. use amu for AMUPol
 
 Then it asks for the concentration, say x mM
-it asks for the volume to br prepared in microlitres say y $\mu$l.
+
+It asks for the volume to br prepared in microlitres say y $\mu$l.
 
 It calculates the weight in mg based on the molecular weight (say z g/mol):
-![Figure](https://latex.codecogs.com/svg.image?\frac{xyz}{1e6})
+
+Weight of biradical needed in mg = ![Figure](https://latex.codecogs.com/svg.image?\frac{xyz}{1e6})
+
+If you have suggestions for adding other biradicals, please let me know.
+
+The file for the calculation is:
+https://tinyurl.com/yeyv2mda
