@@ -48,3 +48,16 @@ It takes distance between the two nuclei in Angstrom, and calculates the dipolar
 
 The file for the calculation is:
 https://github.com/dnp-grenoble/nmr_and_dnp_tools/blob/20d72131f5a76148ab1a86977a6150bbbffdf406/dipolar_strength_calc.py
+
+## Biradical weight calculator
+
+The script is to calculate the weight of biradical needed in milligrams to prepare solution for impregnation of samples.
+
+It asks the user for input of biradical. **Please use the short names from the dataframe/csv file.**
+e.g. use amu for AMUPol
+
+Then it asks for the concentration, say x mM
+it asks for the volume to br prepared in microlitres say y $\mu$l.
+
+It calculates the weight in mg based on the molecular weight (say z g/mol):
+![Figure](https://latex.codecogs.com/svg.image?\frac{xyz}{1e6})
